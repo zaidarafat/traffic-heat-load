@@ -1,0 +1,15 @@
+data/p2_bg_nodes.npz: 20 sources, pool 1282 discrepancies from 641 sources, calibrated min-p threshold 0.0094
+pool self-check (leave-one-source-out): share of pool members rejected = 0.048
+
+Acceptance rate by generator (accept_test = proposed test, 8 criteria, calibrated min-p)
+           accept_test  accept_marginal  ACF_err  H_err  VT_err  PROF_err  discriminative  predictive  context_fid  precision  recall  authenticity
+generator                                                                                                                                          
+REAL-ctrl         1.00             1.00     0.95   1.00    1.00      0.95             1.0        0.95         0.90        1.0     1.0           1.0
+IID               0.63             1.00     0.32   0.30    0.80      0.97             1.0        0.23         0.90        1.0     1.0           1.0
+SEAS-IID          0.73             1.00     0.82   0.32    0.73      1.00             1.0        0.83         0.90        1.0     1.0           1.0
+SEAS-AR1          0.97             1.00     1.00   0.90    0.95      0.97             1.0        0.97         0.95        1.0     1.0           1.0
+SEAS-fGn          1.00             1.00     0.98   0.92    0.97      0.95             1.0        0.95         0.88        1.0     1.0           1.0
+RGAN              0.98             1.00     0.83   0.92    0.98      0.92             1.0        1.00         0.97        1.0     1.0           1.0
+TVAE              1.00             0.98     0.97   0.98    0.95      0.95             1.0        1.00         0.97        1.0     1.0           1.0
+DDPM              0.92             0.97     0.93   0.85    0.97      0.95             1.0        0.98         0.93        1.0     1.0           1.0
+DeepAR            0.97             1.00     0.98   0.97    0.98      0.95             1.0        1.00         0.87        1.0     1.0           1.0

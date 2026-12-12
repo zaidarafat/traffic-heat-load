@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+PyWavelets
+scikit-learn
+torch
+requests

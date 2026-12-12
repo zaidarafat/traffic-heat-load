@@ -1,0 +1,68 @@
+services_conf: 756 services, 37 racks; max |acceptance - 24_service_eval| = 0.0000
+
+== A/B. Acceptance under every test (same pool, same calibrated rule); last row: pool self-check
+generator          REAL-ctrl  SCHED    REG  REG-IID  REG-fGn  CDeepAR  CDDPM  HYBRID   CSDI  pool self-check
+proposed               0.958  0.907  0.739    0.941    0.958    0.886  0.897   0.947  0.913            0.047
+P1_criteria            0.956  0.907  0.784    0.947    0.962    0.898  0.858   0.958  0.948            0.048
+PEAK_only              0.952  0.942  0.927    0.940    0.947    0.823  0.913   0.943  0.915            0.049
+H_dfa                  0.933  0.894  0.679    0.897    0.974    0.925  0.982   0.980  0.886            0.049
+H_whittle              0.943  0.839  0.817    0.917    0.961    0.925  0.973   0.962  0.892            0.050
+H_wavelet              0.950  0.610  0.721    0.318    0.845    0.918  0.968   0.871  0.861            0.050
+MSMMD                  0.955  0.954  0.956    0.959    0.964    0.917  0.802   0.965  0.968            0.049
+C2ST_LR                0.959  0.870  0.877    0.900    0.914    0.859  0.630   0.919  0.919            0.050
+C2ST_GB                0.968  0.926  0.901    0.915    0.925    0.802  0.620   0.922  0.888            0.049
+proposed_Hwhittle      0.958  0.873  0.791    0.937    0.958    0.876  0.897   0.946  0.910            0.049
+proposed_Hwavelet      0.959  0.787  0.747    0.754    0.948    0.879  0.896   0.937  0.909            0.049
+proposed_tail1         0.956  0.910  0.742    0.944    0.959    0.891  0.901   0.950  0.918            0.047
+proposed_tail5         0.956  0.911  0.742    0.945    0.962    0.890  0.900   0.954  0.918            0.047
+
+== C. Downstream link: AUC of the share of a rack's services rejected for rack overheating (cooling sized on the candidate's p99.9, idle 0.4); service-level AUC for peak < 90 % of real
+             test  AUC_rack_overheat    lo    hi  AUC_service_peak_under10
+         proposed              0.708 0.625 0.778                     0.666
+      P1_criteria              0.744 0.669 0.813                     0.625
+        PEAK_only              0.575 0.469 0.688                     0.750
+            H_dfa              0.541 0.440 0.631                     0.519
+        H_whittle              0.542 0.436 0.627                     0.515
+        H_wavelet              0.492 0.407 0.553                     0.492
+            MSMMD              0.612 0.528 0.737                     0.637
+          C2ST_LR              0.655 0.581 0.747                     0.638
+          C2ST_GB              0.582 0.501 0.676                     0.638
+proposed_Hwhittle              0.711 0.635 0.779                     0.668
+proposed_Hwavelet              0.643 0.561 0.720                     0.627
+   proposed_tail1              0.650 0.549 0.743                     0.664
+   proposed_tail5              0.647 0.555 0.735                     0.670
+
+== Generators under the proposed test (CSDI included if 31_csdi.py was run)
+           accepted  peak_under10  peak_ratio_median  racks_overheated
+generator                                                             
+REAL-ctrl     0.958         0.216              0.994             0.081
+SCHED         0.907         0.443              0.917             0.189
+REG           0.739         0.516              0.890             0.108
+REG-IID       0.941         0.123              1.126             0.000
+REG-fGn       0.958         0.166              1.090             0.000
+CDeepAR       0.886         0.175              1.215             0.000
+CDDPM         0.897         0.467              0.925             0.189
+HYBRID        0.947         0.164              1.087             0.000
+CSDI          0.913         0.373              0.967             0.018
+
+== D. Exchangeability: day 2 (adjacent to the test day) vs day 1 (far) discrepancies
+criterion  share_near_smaller  wilcoxon_p  median_near  median_far
+       KS              0.6303      0.0000       0.1271      0.1427
+       W1              0.5754      0.0000       0.1277      0.1375
+     ACFr              0.3810      0.0000       0.1211      0.1007
+       Hr              0.5317      0.0283       0.0890      0.1251
+      VTr              0.4167      0.0000       0.6198      0.4873
+     TAIL              0.4519      0.2417       0.2089      0.1166
+      MMD              0.5529      0.0003       0.0095      0.0112
+     PEAK              0.5147      0.7136       0.0560      0.0614
+   COUPLE              0.5529      0.0024       0.1387      0.1536
+     PROF              0.9127      0.0000       0.0533      0.1507
+
+== B. Residual H of the reference day: medians and Spearman correlation of the estimators
+H_dfa        1.337
+H_whittle    1.354
+H_wavelet    1.292
+           H_dfa  H_whittle  H_wavelet
+H_dfa      1.000      0.937      0.775
+H_whittle  0.937      1.000      0.824
+H_wavelet  0.775      0.824      1.000

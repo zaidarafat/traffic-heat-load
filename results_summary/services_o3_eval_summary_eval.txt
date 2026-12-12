@@ -1,0 +1,14 @@
+services_o3: 751 services, pool 1502 discrepancies, calibrated min-p threshold 0.0073
+pool self-check (leave-one-source-out): share of pool members rejected = 0.047
+
+Acceptance (accept_test) and share of p > 0.05 per criterion; peak = 99.9th percentile of CPU / real
+           accept_test    KS    W1  ACFr    Hr   VTr  TAIL   MMD  PEAK  COUPLE  PROF  peak_ratio_median  peak_under_10pct
+generator                                                                                                                
+REAL-ctrl         0.97  0.97  0.98  0.95  0.96  0.94  0.95  0.98  0.97    0.97  0.99               0.99              0.22
+SCHED             0.93  0.95  0.97  0.95  0.87  0.95  0.96  0.95  0.93    0.92  0.98               0.93              0.40
+REG               0.38  0.95  0.98  0.83  0.60  0.95  0.95  0.96  0.90    0.26  0.99               0.93              0.44
+REG-IID           0.77  0.97  0.97  0.85  0.50  0.97  0.89  0.97  0.87    0.82  0.99               1.15              0.07
+REG-fGn           0.88  0.97  0.98  0.94  0.68  0.97  0.91  0.97  0.91    0.87  0.98               1.11              0.11
+CDeepAR           0.68  0.81  0.74  0.87  0.68  0.81  0.68  0.79  0.57    0.70  0.67               1.34              0.15
+CDDPM             0.70  0.56  0.66  0.98  0.83  0.98  0.96  0.65  0.78    0.52  0.75               0.89              0.51
+HYBRID            0.91  0.96  0.97  0.95  0.71  0.97  0.90  0.97  0.89    0.86  0.98               1.10              0.13

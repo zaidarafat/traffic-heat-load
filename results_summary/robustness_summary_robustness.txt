@@ -1,0 +1,118 @@
+
+== services: share of racks overheated
+generator                      REAL-ctrl  SCHED    REG  REG-IID  REG-fGn  CDeepAR  CDDPM  HYBRID
+setting                                                                                         
+main                               0.000  0.054  0.054      0.0    0.000    0.000  0.090   0.000
+Cth=0.25                           1.000  1.000  1.000      1.0    1.000    0.991  1.000   1.000
+Cth=0.5                            0.054  0.189  0.108      0.0    0.027    0.000  0.144   0.000
+Cth=2.0                            0.000  0.027  0.027      0.0    0.000    0.000  0.063   0.000
+Cth=4.0                            0.000  0.000  0.000      0.0    0.000    0.000  0.018   0.000
+margin=5%                          0.000  0.000  0.000      0.0    0.000    0.000  0.009   0.000
+margin=10%                         0.000  0.000  0.000      0.0    0.000    0.000  0.000   0.000
+PI=(1,0.02)                        0.000  0.081  0.054      0.0    0.000    0.000  0.090   0.000
+PI=(4,0.1)                         0.000  0.081  0.054      0.0    0.000    0.000  0.090   0.000
+rack=10                            0.093  0.187  0.160      0.0    0.022    0.004  0.231   0.027
+rack=40                            0.000  0.056  0.000      0.0    0.000    0.000  0.019   0.000
+capacity=p99                       0.027  0.108  0.162      0.0    0.018    0.000  0.153   0.009
+random racks (20 draws, mean)      0.034  0.141  0.046      0.0    0.002    0.000  0.124   0.002
+
+== services_conf: share of racks overheated
+generator                      REAL-ctrl  SCHED    REG  REG-IID  REG-fGn  CDeepAR  CDDPM  HYBRID
+setting                                                                                         
+main                               0.081  0.189  0.108    0.000    0.000    0.000  0.189   0.000
+Cth=0.25                           1.000  1.000  1.000    1.000    1.000    1.000  1.000   1.000
+Cth=0.5                            0.108  0.324  0.216    0.000    0.036    0.000  0.297   0.009
+Cth=2.0                            0.027  0.081  0.027    0.000    0.000    0.000  0.135   0.000
+Cth=4.0                            0.000  0.000  0.000    0.000    0.000    0.000  0.063   0.000
+margin=5%                          0.000  0.027  0.000    0.000    0.000    0.000  0.054   0.000
+margin=10%                         0.000  0.000  0.000    0.000    0.000    0.000  0.009   0.000
+PI=(1,0.02)                        0.081  0.189  0.108    0.000    0.000    0.000  0.189   0.000
+PI=(4,0.1)                         0.081  0.189  0.108    0.000    0.000    0.000  0.189   0.000
+rack=10                            0.080  0.240  0.213    0.004    0.013    0.009  0.298   0.018
+rack=40                            0.056  0.056  0.000    0.000    0.019    0.000  0.056   0.000
+capacity=p99                       0.135  0.189  0.216    0.054    0.063    0.000  0.297   0.018
+random racks (20 draws, mean)      0.034  0.178  0.114    0.001    0.009    0.000  0.227   0.008
+
+== bootstrap (95 % intervals)
+        split    unit  metric generator  mean    lo    hi  diff_HYBRID_minus  diff_lo  diff_hi
+     services    rack    over REAL-ctrl 0.000 0.000 0.000              0.000    0.000    0.000
+     services    rack    over     SCHED 0.054 0.000 0.135             -0.054   -0.135    0.000
+     services    rack    over       REG 0.054 0.000 0.135             -0.054   -0.135    0.000
+     services    rack    over   REG-IID 0.000 0.000 0.000              0.000    0.000    0.000
+     services    rack    over   REG-fGn 0.000 0.000 0.000              0.000    0.000    0.000
+     services    rack    over   CDeepAR 0.000 0.000 0.000              0.000    0.000    0.000
+     services    rack    over     CDDPM 0.090 0.036 0.153             -0.090   -0.153   -0.036
+     services    rack    over    HYBRID 0.000 0.000 0.000                NaN      NaN      NaN
+     services service  accept REAL-ctrl 0.954 0.938 0.968              0.012   -0.001    0.026
+     services service  accept     SCHED 0.894 0.873 0.917              0.072    0.051    0.093
+     services service  accept       REG 0.701 0.667 0.732              0.265    0.235    0.297
+     services service  accept   REG-IID 0.950 0.934 0.964              0.016    0.006    0.028
+     services service  accept   REG-fGn 0.966 0.954 0.978             -0.000   -0.007    0.006
+     services service  accept   CDeepAR 0.862 0.842 0.881              0.104    0.085    0.125
+     services service  accept     CDDPM 0.922 0.907 0.936              0.045    0.030    0.060
+     services service  accept    HYBRID 0.966 0.954 0.978                NaN      NaN      NaN
+     services service under10 REAL-ctrl 0.205 0.179 0.234             -0.062   -0.087   -0.036
+     services service under10     SCHED 0.401 0.368 0.438             -0.257   -0.292   -0.224
+     services service under10       REG 0.455 0.422 0.491             -0.312   -0.342   -0.281
+     services service under10   REG-IID 0.099 0.080 0.120              0.045    0.033    0.057
+     services service under10   REG-fGn 0.132 0.111 0.155              0.011    0.001    0.022
+     services service under10   CDeepAR 0.113 0.096 0.133              0.030    0.009    0.052
+     services service under10     CDDPM 0.453 0.429 0.478             -0.310   -0.335   -0.284
+     services service under10    HYBRID 0.143 0.122 0.168                NaN      NaN      NaN
+services_conf    rack    over REAL-ctrl 0.081 0.000 0.189             -0.081   -0.189    0.000
+services_conf    rack    over     SCHED 0.189 0.081 0.324             -0.189   -0.324   -0.081
+services_conf    rack    over       REG 0.108 0.027 0.216             -0.108   -0.216   -0.027
+services_conf    rack    over   REG-IID 0.000 0.000 0.000              0.000    0.000    0.000
+services_conf    rack    over   REG-fGn 0.000 0.000 0.000              0.000    0.000    0.000
+services_conf    rack    over   CDeepAR 0.000 0.000 0.000              0.000    0.000    0.000
+services_conf    rack    over     CDDPM 0.189 0.108 0.279             -0.189   -0.279   -0.108
+services_conf    rack    over    HYBRID 0.000 0.000 0.000                NaN      NaN      NaN
+services_conf service  accept REAL-ctrl 0.958 0.943 0.972             -0.011   -0.029    0.005
+services_conf service  accept     SCHED 0.907 0.886 0.927              0.040    0.021    0.059
+services_conf service  accept       REG 0.739 0.709 0.771              0.207    0.177    0.237
+services_conf service  accept   REG-IID 0.941 0.926 0.956              0.005   -0.009    0.019
+services_conf service  accept   REG-fGn 0.958 0.945 0.970             -0.011   -0.022   -0.002
+services_conf service  accept   CDeepAR 0.886 0.866 0.905              0.060    0.041    0.080
+services_conf service  accept     CDDPM 0.897 0.883 0.912              0.049    0.032    0.066
+services_conf service  accept    HYBRID 0.947 0.931 0.961                NaN      NaN      NaN
+services_conf service under10 REAL-ctrl 0.216 0.188 0.246             -0.051   -0.077   -0.026
+services_conf service under10     SCHED 0.443 0.407 0.478             -0.279   -0.312   -0.246
+services_conf service under10       REG 0.516 0.480 0.552             -0.351   -0.384   -0.319
+services_conf service under10   REG-IID 0.123 0.102 0.145              0.042    0.030    0.054
+services_conf service under10   REG-fGn 0.166 0.143 0.190             -0.001   -0.014    0.010
+services_conf service under10   CDeepAR 0.175 0.151 0.198             -0.010   -0.033    0.012
+services_conf service under10     CDDPM 0.467 0.444 0.492             -0.303   -0.331   -0.277
+services_conf service under10    HYBRID 0.164 0.142 0.187                NaN      NaN      NaN
+
+== chain bootstrap (95 % intervals)
+        split    test    heat    traffic  mean    lo    hi
+     services    heat  HYBRID      T-IID 0.892 0.871 0.912
+     services    heat  HYBRID     T-REAL 0.968 0.955 0.980
+     services    heat  HYBRID T-SEAS-AR1 0.946 0.930 0.960
+     services    heat  HYBRID T-SEAS-IID 0.951 0.937 0.965
+     services    heat  HYBRID T-SEAS-fGn 0.948 0.934 0.961
+     services    heat REG-fGn      T-IID 0.892 0.872 0.912
+     services    heat REG-fGn     T-REAL 0.968 0.955 0.980
+     services    heat REG-fGn T-SEAS-AR1 0.941 0.925 0.956
+     services    heat REG-fGn T-SEAS-IID 0.949 0.933 0.964
+     services    heat REG-fGn T-SEAS-fGn 0.942 0.927 0.957
+     services traffic              T-IID 0.952 0.936 0.966
+     services traffic             T-REAL 1.000 1.000 1.000
+     services traffic         T-SEAS-AR1 0.535 0.502 0.568
+     services traffic         T-SEAS-IID 0.395 0.361 0.427
+     services traffic         T-SEAS-fGn 0.512 0.478 0.547
+services_conf    heat  HYBRID      T-IID 0.873 0.850 0.894
+services_conf    heat  HYBRID     T-REAL 0.954 0.938 0.968
+services_conf    heat  HYBRID T-SEAS-AR1 0.941 0.926 0.956
+services_conf    heat  HYBRID T-SEAS-IID 0.946 0.931 0.960
+services_conf    heat  HYBRID T-SEAS-fGn 0.945 0.931 0.959
+services_conf    heat REG-fGn      T-IID 0.879 0.856 0.899
+services_conf    heat REG-fGn     T-REAL 0.960 0.946 0.974
+services_conf    heat REG-fGn T-SEAS-AR1 0.943 0.929 0.957
+services_conf    heat REG-fGn T-SEAS-IID 0.952 0.938 0.965
+services_conf    heat REG-fGn T-SEAS-fGn 0.947 0.932 0.960
+services_conf traffic              T-IID 0.963 0.949 0.976
+services_conf traffic             T-REAL 1.000 1.000 1.000
+services_conf traffic         T-SEAS-AR1 0.529 0.494 0.563
+services_conf traffic         T-SEAS-IID 0.381 0.348 0.414
+services_conf traffic         T-SEAS-fGn 0.504 0.469 0.537

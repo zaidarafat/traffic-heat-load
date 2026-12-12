@@ -1,0 +1,34 @@
+services_o2: 37 racks of 20 services; cooling sized on the generator's 99.9th percentile, real test-day heat applied
+
+idle fraction 0.4 (main)
+generator  sizing_ratio_median  undersized_share  undersized_5pct_share  racks_overheated  min_above_27_mean  degmin_above_27_mean  T_max_median
+REAL-ctrl                1.001             0.486                  0.000             0.000              0.000                 0.000        24.127
+    SCHED                0.972             0.919                  0.297             0.135             19.622                38.134        24.369
+      REG                0.976             0.703                  0.162             0.162             17.270                21.836        24.275
+  REG-IID                1.045             0.117                  0.027             0.009              0.198                 0.013        24.106
+  REG-fGn                1.031             0.162                  0.045             0.000              0.000                 0.000        24.106
+  CDeepAR                0.951             0.820                  0.495             0.495            198.477              1795.568        26.955
+    CDDPM                0.994             0.595                  0.153             0.108             40.946               646.862        24.161
+   HYBRID                1.035             0.189                  0.018             0.018              0.270                 0.018        24.106
+
+idle fraction 0.25 (sensitivity)
+generator  sizing_ratio_median  undersized_share  undersized_5pct_share  racks_overheated  min_above_27_mean  degmin_above_27_mean  T_max_median
+REAL-ctrl                1.001             0.486                  0.000             0.027              1.649                 0.392        24.159
+    SCHED                0.967             0.919                  0.378             0.162             24.081                63.182        24.460
+      REG                0.971             0.703                  0.270             0.189             22.568                41.748        24.342
+  REG-IID                1.053             0.117                  0.027             0.009              0.423                 0.255        24.133
+  REG-fGn                1.037             0.162                  0.045             0.009              0.342                 0.120        24.133
+  CDeepAR                0.941             0.820                  0.595             0.550            216.865              2387.567        27.687
+    CDDPM                0.993             0.595                  0.198             0.108             45.495               838.305        24.201
+   HYBRID                1.042             0.189                  0.018             0.018              0.820                 0.479        24.133
+
+idle fraction 0.6 (sensitivity)
+generator  sizing_ratio_median  undersized_share  undersized_5pct_share  racks_overheated  min_above_27_mean  degmin_above_27_mean  T_max_median
+REAL-ctrl                1.000             0.486                  0.000             0.000              0.000                 0.000        24.085
+    SCHED                0.980             0.919                  0.108             0.108             12.703                 9.969        24.246
+      REG                0.983             0.703                  0.081             0.081              5.757                 2.745        24.185
+  REG-IID                1.032             0.117                  0.009             0.000              0.000                 0.000        24.071
+  REG-fGn                1.022             0.162                  0.000             0.000              0.000                 0.000        24.071
+  CDeepAR                0.964             0.820                  0.387             0.441            162.090              1026.894        25.975
+    CDDPM                0.996             0.595                  0.072             0.081             35.685               395.219        24.107
+   HYBRID                1.025             0.189                  0.018             0.000              0.000                 0.000        24.071

@@ -1,0 +1,13 @@
+services_o2: 754 services, 37 racks; traffic test threshold 0.0133 (pool self-check 0.049); heat test threshold 0.0080 (pool self-check 0.048)
+
+   heat    traffic  accept_heat  peak_ratio  peak_under_10pct  accept_traffic  racks_overheated  sizing_ratio  pass_Hr  pass_COUPLE  pass_PEAK  pass_PROF
+ HYBRID     T-REAL        0.946       1.132             0.113           1.000             0.000         1.034    0.928        0.873      0.882      0.987
+ HYBRID      T-IID        0.847       1.096             0.196           0.930             0.117         0.989    0.872        0.617      0.865      0.869
+ HYBRID T-SEAS-IID        0.922       1.154             0.106           0.273             0.000         1.046    0.879        0.830      0.830      0.981
+ HYBRID T-SEAS-AR1        0.923       1.164             0.103           0.477             0.000         1.058    0.918        0.922      0.819      0.964
+ HYBRID T-SEAS-fGn        0.916       1.162             0.101           0.453             0.000         1.053    0.901        0.879      0.821      0.967
+REG-fGn     T-REAL        0.954       1.135             0.115           1.000             0.000         1.037    0.924        0.964      0.894      0.989
+REG-fGn      T-IID        0.854       1.091             0.198           0.930             0.153         0.996    0.897        0.687      0.886      0.874
+REG-fGn T-SEAS-IID        0.931       1.146             0.115           0.273             0.000         1.039    0.873        0.882      0.834      0.983
+REG-fGn T-SEAS-AR1        0.914       1.152             0.116           0.477             0.000         1.046    0.905        0.925      0.826      0.965
+REG-fGn T-SEAS-fGn        0.922       1.151             0.115           0.453             0.000         1.048    0.900        0.915      0.826      0.969
