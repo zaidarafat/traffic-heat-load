@@ -1,0 +1,24 @@
+services_conf_o2: 756 services; natural ratio (days 1 and 2 / test day), median {'ridge': 0.902, 'gbt': 1.02}, 95 % quantile {'ridge': 4.981, 'gbt': 3.006}
+
+Per generator (U = error when trained on the candidate / error when trained on the real test day)
+           median_U_ridge  median_U_gbt  inadequate_ridge  inadequate_gbt  inadequate
+generator                                                                            
+REAL-ctrl           1.025         1.050             0.036           0.045       0.065
+SCHED               0.864         0.984             0.011           0.026       0.032
+REG                 0.219         0.852             0.008           0.016       0.022
+REG-IID             0.470         0.981             0.023           0.038       0.056
+REG-fGn             1.016         1.159             0.088           0.070       0.136
+CDeepAR             1.451         1.662             0.110           0.278       0.342
+CDDPM               1.037         1.457             0.032           0.157       0.175
+CSDI                0.846         0.986             0.017           0.022       0.038
+HYBRID              1.016         1.157             0.086           0.075       0.137
+
+AUC of each test (1 - min p) for training inadequacy (either model)
+               AUC
+proposed     0.730
+P1_criteria  0.786
+PEAK_only    0.725
+Hr_only      0.590
+MSMMD        0.842
+C2ST_LR      0.748
+C2ST_GB      0.772
