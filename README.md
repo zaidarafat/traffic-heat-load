@@ -1,6 +1,6 @@
 # traffic-heat-load
 
-Code for the paper **"Traffic-Conditioned Generation of Data-Centre Heat Load: Multi-Scale Coupling, Long-Memory Residuals and Thermal Risk"** (Z. Arafat and M. Ronkin).
+Code for the paper **"Traffic-Conditioned Synthetic Heat Load for Data Centers: Suitability for Cooling Design and Model Training under Limited Real Data"** (Z. Arafat and M. Ronkin).
 
 The code downloads the public [Alibaba microservice trace v2022](https://github.com/alibaba/clusterdata/tree/master/cluster-trace-microservices-v2022), measures how request traffic drives CPU (heat load) at different time scales, trains and evaluates heat-load generators conditioned on traffic, and measures the thermal consequence of generator errors.
 
@@ -21,6 +21,8 @@ Every script states in its header what it does and when the analysis was specifi
 | Rolling-origin replication | `28_prepare_origins.py` + `run_p2_origins.bat` | `results/services*_o2/`, `results/services*_o3/` |
 | Revision: CSDI with the settings of its paper (official code, downloaded into `third_party/CSDI`) | `31_csdi.py` | `results/services*/synthetic/CSDI.npz` |
 | Revision: baselines under the same null, estimator sensitivity, thermal downstream link, exchangeability | `30_revision_analysis.py`, `--all` | `results/services*/revision/`, `results/revision_combined/` |
+| External check of the power and thermal assumptions on measured hosts (Ilager et al., UCC 2023; `dataset1_combined.csv` and `dataset2_combined.csv` from Zenodo, doi 10.5281/zenodo.10069401, in `data/ilager/`) | `32_ilager_validation.py --step all` | `results/ilager/` |
+| Training on generated load: train on generated CPU, test on real CPU (`run_p2_tstr.bat`) | `33_tstr_services.py`, `--all` | `results/services*/tstr/`, `results/tstr_services/` |
 
 The Windows batch files (`run_*.bat`; `run_p2_revision.bat` for the revision) run the steps in the order used for the paper. Add `--split 1` to run the confirmation half.
 
@@ -39,4 +41,4 @@ Python 3.10+ and the packages in `requirements.txt`. The neural generators run o
 
 ## License
 
-MIT. The Alibaba trace has its own license; see the trace repository.
+MIT. The Alibaba trace and the Ilager et al. host records have their own licenses; see their repositories.
